@@ -1,7 +1,7 @@
 import os
 
-YEAR = "2025"
-for day in range(1, 13):
+YEAR = "2026"
+for day in range(1, 26):
     if not os.path.isdir(os.path.join(YEAR, str(day))):
         os.mkdir(os.path.join(YEAR, str(day)))
     if not os.path.isfile(os.path.join(YEAR, str(day), "input.txt")):
